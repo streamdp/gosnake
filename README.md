@@ -1,6 +1,6 @@
+# GoSnake
 <p align="center">
-  <h3 align="center">gosnake</h3>
-  <p align="center">
+  <p align="left">
     <a href="https://github.com/streamdp/gosnake/releases/latest">
       <img alt="GitHub release" src="https://img.shields.io/github/v/release/streamdp/gosnake.svg?logo=github&style=flat-square">
     </a>
@@ -9,9 +9,10 @@
     </a>
   </p>
 </p>
-<p align="center">
-Another one version of the classic snake game written in golang with a library tcell. This is a test task for the position Golang developer.
-</p>
+
+**GoSnake** is another implementation of the classic Snake game, written in Go using the _tcell_ library.
+
+Originally developed as a technical test assignment for a Golang Developer position, this project explores terminal-based UI development and game logic in Go.
 
 # Build the app
 
